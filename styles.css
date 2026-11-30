@@ -63,8 +63,13 @@ h1 {
     display: block;            /* Transforma em bloco para aceitar as margens laterais */
     width: max-content;        /* Faz o bloco ter o tamanho exato do texto */
     margin: 20px auto;
-
 }
+
+h1:hover {
+  background-color: #df4e44; /* Escurece um pouco o verde quando o mouse passa por cima */
+  transform: scale(1.05);
+}
+
 
 h2 {
     font-family: 'Courier New'; 
@@ -141,35 +146,6 @@ h3 {
     background-color: #000000;
 }
 
-/* ----------------------------------------PROXIMAS IMAGENS-------------------------------------------- */
-
-.bloco-imagens-2 {
-    display: flex;
-    flex-direction: row;       /* Deixa os dois quadrados lado a lado */
-    justify-content: center;   /* Centraliza o conjunto na tela */
-    gap: 30px;                 /* Cria um espaço de 30px entre um quadrado e o outro */
-    margin: 20px auto;         /* Dá espaço acima e abaixo dos blocos */
-}
-
-.container2 {
-    display: flex;
-    width: max-content;         
-    background-color: #8b251e; 
-    border: 3px solid #c49a6c;  
-    padding: 6px;               /* O espaço vermelho ao redor de cada foto */
-    box-shadow: 0 4px 10px rgba(0,0,0,0.7);
-    justify-content: center;   
-    align-items: center;       
-}
-
-#img2, #img2-3 {
-    width: 450px;       /* Mantém a largura padrão para ambas */
-    height: 280px;      /* CORREÇÃO: Força as duas imagens a terem a mesma altura exata */
-    object-fit: cover;  /* MÁGICA: Corta as sobrinhas da imagem mais esticada para preencher a moldura sem distorcer */
-    display: block;     /* Elimina frestas vermelhas na parte inferior */
-    border-radius: 0;   
-}
-
 /* ----------------------------------------BOTÃO DE JOGAR-------------------------------------------- */
 
 #botaosalvar{
@@ -241,7 +217,7 @@ h3 {
 
 /* ---------------------------------------- PARTE 2 WIKI -------------------------------------------- */
 
-.container-creak {
+.container-entidade {
     display: flex;       /* Alinha a imagem e a div de conteúdo lado a lado */
     gap: 20px;          /* Cria um espaço entre a imagem e o texto */
     align-items: center;   /* Alinha o topo da imagem com o topo do texto */
@@ -252,22 +228,22 @@ h3 {
     margin-bottom: 30px;
 }
 
-.container-creak p {
+.container-entidade p {
     font-family: 'Super Mario 256', sans-serif;    
 }
 
-.container-creak li {
+.container-entidade li {
     font-family: 'Times New Roman';
     text-transform: none; /* Garante que o texto não fique todo em maiúsculas */
 }
 
-#imgcreak {
+#imgsamuel {
     width: 300px;       /* Define uma largura fixa padrão para a imagem */
     height: auto;       /* Mantém a proporção da imagem */
     object-fit: cover;  /* Garante que a imagem não fique distorcida */
 }
 
-.conteudo-creak h2 {
+.conteudo-entidade h2 {
     font-family: 'Super Mario 256', sans-serif;
     background-color: #c49a6c; /* O fundo verde do bloco */
     color: #ffffff;            /* Texto branco */
@@ -277,7 +253,7 @@ h3 {
     margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
 }
 
-.container-creak .jumpscare-creak {
+.container-entidade .jumpscare-entidade {
     text-decoration: none;
     font-family: 'Super Mario 256', sans-serif;
     background-color: #e63030; /* O fundo verde do bloco */
@@ -288,167 +264,12 @@ h3 {
     margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
 }
 
-.container-creak .jumpscare-creak:hover {
+.container-entidade .jumpscare-entidade:hover {
   background-color: #721009; /* Escurece um pouco o verde quando o mouse passa por cima */
   transform: scale(1.05);
 }
 
-/* ----------- 2 entidade: -------------- */
 
-.container-honcho {
-    display: flex;       /* Alinha a imagem e a div de conteúdo lado a lado */
-    gap: 20px;          /* Cria um espaço entre a imagem e o texto */
-    align-items: center;   /* Alinha o topo da imagem com o topo do texto */
-    background-color: #1a0f0a; /* Cor de fundo do cartão */
-    border: 3px solid #c49a6c;  /* Borda dourada do cartão */
-    padding: 10px;
-    border-radius: 8px;
-    margin-bottom: 30px;
-}
-
-.container-honcho p {
-    font-family: 'Super Mario 256', sans-serif;    
-}
-
-.container-honcho li {
-    font-family: "Times New Roman";
-}
-
-#imghoncho {
-    width: 300px;       /* Define uma largura fixa padrão para a imagem */
-    height: auto;       /* Mantém a proporção da imagem */
-    object-fit: cover;  /* Garante que a imagem não fique distorcida */
-}
-
-.conteudo-honcho h2 {
-    font-family: 'Super Mario 256', sans-serif;
-    background-color: #c49a6c; /* O fundo verde do bloco */
-    color: #ffffff;            /* Texto branco */
-    padding: 10px 20px;        /* Espaçamento interno para criar a caixinha */
-    display: inline-block;;    /* Faz a caixinha abraçar apenas o tamanho do texto */
-    text-align: center;
-    margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
-}
-
-.container-honcho .jumpscare-honcho {
-    text-decoration: none;
-    font-family: 'Super Mario 256', sans-serif;
-    background-color: #e63030; /* O fundo verde do bloco */
-    color: #ffffff;            /* Texto branco */
-    padding: 10px 20px;        /* Espaçamento interno para criar a caixinha */
-    display: inline-block;;    /* Faz a caixinha abraçar apenas o tamanho do texto */
-    text-align: center;
-    margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
-}
-
-.container-honcho .jumpscare-ransom:hover {
-  background-color: #721009; /* Escurece um pouco o verde quando o mouse passa por cima */
-  transform: scale(1.05);
-}
-
-/* ----------- 3 entidade --------------- */
-
-.container-ransom {
-    display: flex;       /* Alinha a imagem e a div de conteúdo lado a lado */
-    gap: 20px;          /* Cria um espaço entre a imagem e o texto */
-    align-items: center;   /* Alinha o topo da imagem com o topo do texto */
-    background-color: #1a0f0a; /* Cor de fundo do cartão */
-    border: 3px solid #c49a6c;  /* Borda dourada do cartão */
-    padding: 10px;
-    border-radius: 8px;
-    margin-bottom: 30px;
-}
-
-.container-ransom p {
-    font-family: 'Super Mario 256', sans-serif;    
-}
-
-.container-ransom li {
-    font-family: "Times New Roman";
-}
-
-#imgransom {
-    width: 300px;       /* Define uma largura fixa padrão para a imagem */
-    height: auto;       /* Mantém a proporção da imagem */
-    object-fit: cover;  /* Garante que a imagem não fique distorcida */
-}
-
-.conteudo-ransom h2 {
-    font-family: 'Super Mario 256', sans-serif;
-    background-color: #c49a6c; /* O fundo verde do bloco */
-    color: #ffffff;            /* Texto branco */
-    padding: 10px 20px;        /* Espaçamento interno para criar a caixinha */
-    display: inline-block;;    /* Faz a caixinha abraçar apenas o tamanho do texto */
-    text-align: center;
-    margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
-}
-
-.container-ransom .jumpscare-ransom {
-    text-decoration: none;
-    font-family: 'Super Mario 256', sans-serif;
-    background-color: #e63030; /* O fundo verde do bloco */
-    color: #ffffff;            /* Texto branco */
-    padding: 10px 20px;        /* Espaçamento interno para criar a caixinha */
-    display: inline-block;;    /* Faz a caixinha abraçar apenas o tamanho do texto */
-    text-align: center;
-    margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
-}
-
-.container-ransom .jumpscare-ransom:hover {
-  background-color: #721009; /* Escurece um pouco o verde quando o mouse passa por cima */
-  transform: scale(1.05);
-}
-/* ---------- 4 entidade ----------- */
-
-.container-hijack {
-    display: flex;       /* Alinha a imagem e a div de conteúdo lado a lado */
-    gap: 20px;          /* Cria um espaço entre a imagem e o texto */
-    align-items: center;   /* Alinha o topo da imagem com o topo do texto */
-    background-color: #1a0f0a; /* Cor de fundo do cartão */
-    border: 3px solid #c49a6c;  /* Borda dourada do cartão */
-    padding: 10px;
-    border-radius: 8px;
-}
-
-.container-hijack p {
-    font-family: 'Super Mario 256', sans-serif;    
-}
-
-.container-hijack li {
-    font-family: "Times New Roman";
-}
-
-#imghijack {
-    width: 300px;       /* Define uma largura fixa padrão para a imagem */
-    height: auto;       /* Mantém a proporção da imagem */
-    object-fit: cover;  /* Garante que a imagem não fique distorcida */
-}
-
-.conteudo-hijack h2 {
-    font-family: 'Super Mario 256', sans-serif;
-    background-color: #c49a6c; /* O fundo verde do bloco */
-    color: #ffffff;            /* Texto branco */
-    padding: 10px 20px;        /* Espaçamento interno para criar a caixinha */
-    display: inline-block;;    /* Faz a caixinha abraçar apenas o tamanho do texto */
-    text-align: center;
-    margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
-}
-
-.container-hijack .jumpscare-hijack {
-    text-decoration: none;
-    font-family: 'Super Mario 256', sans-serif;
-    background-color: #e63030; /* O fundo verde do bloco */
-    color: #ffffff;            /* Texto branco */
-    padding: 10px 20px;        /* Espaçamento interno para criar a caixinha */
-    display: inline-block;   /* Faz a caixinha abraçar apenas o tamanho do texto */
-    text-align: center;
-    margin: 0 auto 20px auto;  /* Centraliza e joga um espaço para baixo */
-}
-
-.container-hijack .jumpscare-hijack:hover {
-  background-color: #721009; /* Escurece um pouco o verde quando o mouse passa por cima */
-  transform: scale(1.05);
-}
 
 /* ----------------------------------CONTATO-----------------------------*/
 
